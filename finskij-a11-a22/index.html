@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Финский для жизни</title>
+<meta name="claude:search" content="Самоучитель финского языка для русскоязычных, от A1.1 до A2.2. Двадцать уроков: слова с озвучкой, диалоги, теория, упражнения трёх уровней, аудирование, письмо, интервальное повторение, словарь и встроенный помощник. Крупный шрифт, рассчитан на телефон. Похоже на учебник или приложение для изучения языка.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="20 уроков финского от нуля до A2.2 для русскоязычных">
+<meta name="theme-color" content="#0b4f8a">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app"><p class="load">Загружаю курс…</p></main>
+<nav id="tabs" aria-label="Разделы">
+<a href="#home"><svg viewBox="0 0 24 24"><path d="M6 21V4m0 1h11l-2.500 4L17 13H6"/></svg>Курс</a>
+<a href="#review"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5l2 2m0-5v5h-5M20 12a8 8 0 0 1-14 5l-2-2m0 5v-5h5"/></svg>Повторение<b id="due" hidden></b></a>
+<a href="#words"><svg viewBox="0 0 24 24"><path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM5 18a2 2 0 0 1 2-2h12M9 8h6"/></svg>Словарь</a>
+<a href="#help"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4zM9 9h6M9 12h4"/></svg>Помощник</a>
+</nav>
+<script src="course.js"></script>
+<script src="helper.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
